@@ -3,19 +3,19 @@
    Un acento verde cedro, un acento grana usado con cuentagotas. */
 
 :root{
-  --paper:#FDFCF9;
-  --surface:#FFFFFF;
-  --sunk:#F6F4EE;
-  --ink:#14181A;
-  --ink-soft:#3C4549;
-  --muted:#66706A;
-  --hair:#E8E6DE;
-  --hair-strong:#CCCDC2;
-  --cedro:#17684C;
-  --cedro-tint:#EAF2ED;
-  --grana:#9E2A41;
-  --grana-tint:#F8EDEF;
-  --azul:#2B4C8C;
+  --paper:#FBF5E8;
+  --surface:#FFFCF4;
+  --sunk:#F5EAD5;
+  --ink:#2F2119;
+  --ink-soft:#54433A;
+  --muted:#74604F;
+  --hair:#E8DAC1;
+  --hair-strong:#CBB48F;
+  --cedro:#3B6547;
+  --cedro-tint:#E9EDD9;
+  --grana:#9C382F;
+  --grana-tint:#F8E4D6;
+  --azul:#3A6680;
 
   --display:"Fraunces",Georgia,"Times New Roman",serif;
   --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -23,7 +23,7 @@
 
   --sp:clamp(20px,5vw,40px);
   --radius:14px;
-  --shadow:0 1px 2px rgba(20,24,26,.04), 0 8px 24px -12px rgba(20,24,26,.10);
+  --shadow:0 1px 2px rgba(74,46,24,.04), 0 8px 24px -12px rgba(74,46,24,.10);
   color-scheme:light;
 }
 
@@ -50,7 +50,7 @@ a:hover{text-decoration-color:var(--cedro)}
 a.plain{text-decoration:none}
 
 /* ---------- escala tipográfica ---------- */
-h1,h2,h3,h4{font-family:var(--display);font-weight:600;margin:0;line-height:1.08;letter-spacing:-.018em;font-variation-settings:"SOFT" 0,"WONK" 0}
+h1,h2,h3,h4{font-family:var(--display);font-weight:600;margin:0;line-height:1.08;letter-spacing:-.018em;font-variation-settings:"SOFT" 100}
 h1{font-size:clamp(40px,7vw,76px);letter-spacing:-.032em;line-height:.98}
 h2{font-size:clamp(27px,3.6vw,40px);letter-spacing:-.024em}
 h3{font-size:clamp(19px,2vw,23px);letter-spacing:-.014em}
@@ -75,7 +75,7 @@ html{overflow-x:clip}
 .saltar:focus{top:60px}
 
 /* barra superior */
-.barra{position:sticky;top:0;z-index:50;height:var(--nav);background:rgba(250,249,245,.86);backdrop-filter:saturate(1.8) blur(18px);-webkit-backdrop-filter:saturate(1.8) blur(18px);border-bottom:1px solid var(--hair)}
+.barra{position:sticky;top:0;z-index:50;height:var(--nav);background:rgba(251,245,232,.9);backdrop-filter:saturate(1.8) blur(18px);-webkit-backdrop-filter:saturate(1.8) blur(18px);border-bottom:1px solid var(--hair)}
 .barra-in{max-width:1120px;height:100%;margin:0 auto;padding-inline:20px;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .marca{display:grid;place-items:center;width:44px;height:44px;margin-left:-8px;flex:0 0 auto}
 .marca svg{width:29px;height:29px;fill:var(--cedro)}
@@ -109,27 +109,25 @@ html{overflow-x:clip}
 .hero .lede{text-wrap:balance}
 .botones{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:4px}
 .btn{display:inline-block;padding:11px 22px;border-radius:99px;background:var(--cedro);color:#fff;border:1px solid var(--cedro);text-decoration:none;font-weight:560;font-size:16px;transition:background .15s ease}
-.btn:hover{background:#0F5039}
+.btn:hover{background:#2C4F37}
 .btn.linea{background:none;color:var(--cedro)}
 .btn.linea:hover{background:var(--cedro-tint)}
 .hero-meta{font-size:14px;color:var(--muted)}
-.escena svg{display:block;width:100%;height:auto}
-.escena .esc-m{display:none}
-@media (max-width:699.98px){.escena .esc-d{display:none}.escena .esc-m{display:block}}
+.escena img{display:block;width:min(1120px,100%);height:auto;margin:0 auto}
 .franja{display:block;width:min(1200px,100%);height:auto;margin:0 auto}
-@media (max-width:699.98px){.franja{width:900px;max-width:none;margin-inline:calc(50% - 450px)}}
+@media (max-width:699.98px){.franja{width:820px;max-width:none;margin-inline:calc(50% - 410px)}}
 .franja-caja{overflow:hidden}
 main+.franja-caja{margin-top:clamp(20px,4vw,44px)}
 
 /* secciones: la página corre de corrido y cada enlace llega al título */
 section.panel{padding:var(--aire) max(var(--sp),calc((100% - var(--ancho))/2));display:grid;grid-template-columns:minmax(0,1fr);gap:32px;background:var(--paper)}
-section.panel.banda{--paper:#F7F3EA;--sunk:#FFFFFF}
+section.panel.banda{--paper:#F6EAD2;--sunk:#FFFCF4}
 section.panel{scroll-margin-top:calc(var(--nav) + 30px - var(--aire))}
 main [id]:not(section),footer [id]{scroll-margin-top:calc(var(--nav) + 26px)}
 #inicio{scroll-margin-top:var(--nav)}
 .sec{display:grid;gap:12px}
 .icono{width:42px;height:42px;fill:none;stroke:var(--cedro);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
-.banda .icono{stroke:#B8481F}
+.banda .icono{stroke:#A84A22}
 
 footer.foot{max-width:calc(var(--ancho) + var(--sp)*2);margin:0 auto;padding:30px var(--sp) 60px;display:grid;gap:7px;font-size:14px;color:var(--muted)}
 
@@ -282,24 +280,24 @@ table.tbl td:first-child{color:var(--ink);font-weight:520}
 .leyenda{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;color:var(--ink-soft);list-style:none;margin:0;padding:0}
 .leyenda li{display:flex;align-items:center;gap:8px}
 .leyenda i{width:14px;height:14px;border-radius:4px;border:1px solid}
-.leyenda .jottar{background:#DDEBE3;border-color:#17684C}
-.leyenda .gimate{background:#DFE7F4;border-color:#2B4C8C}
-.leyenda .mex{background:#F3E9DC;border-color:#A97B45}
+.leyenda .jottar{background:#DFE8D2;border-color:#3B6547}
+.leyenda .gimate{background:#DCE8EC;border-color:#3A6680}
+.leyenda .mex{background:#F6E2C4;border-color:#AD7434}
 .leyenda .lib{border:0;width:auto;height:auto;font:650 10px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--cedro);border-radius:99px;padding:4px 7px}
 .arbol-lienzo{position:relative;margin-inline:auto}
 .arbol-lienzo svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.arbol-lienzo path{fill:none;stroke:#A9ACA2;stroke-width:1.75}
+.arbol-lienzo path{fill:none;stroke:#A08463;stroke-width:1.75}
 .pp{
-  --t:#F3E9DC;--l:#A97B45;
+  --t:#F6E2C4;--l:#AD7434;
   font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--hair-strong);border-top:3px solid var(--l);
   border-radius:10px;padding:9px 6px 10px;cursor:pointer;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
-  box-shadow:0 1px 2px rgba(20,24,26,.05);transition:box-shadow .15s ease,border-color .15s ease
+  box-shadow:0 1px 2px rgba(74,46,24,.05);transition:box-shadow .15s ease,border-color .15s ease
 }
-.pp.jottar{--t:#DDEBE3;--l:#17684C}
-.pp.gimate{--t:#DFE7F4;--l:#2B4C8C}
-.pp:hover{box-shadow:0 5px 16px -6px rgba(20,24,26,.28)}
+.pp.jottar{--t:#DFE8D2;--l:#3B6547}
+.pp.gimate{--t:#DCE8EC;--l:#3A6680}
+.pp:hover{box-shadow:0 5px 16px -6px rgba(74,46,24,.28)}
 .pp:focus-visible{outline:2px solid var(--l);outline-offset:2px}
-.pp[aria-pressed=true]{border-color:var(--l);box-shadow:0 0 0 2px var(--t),0 5px 16px -6px rgba(20,24,26,.25)}
+.pp[aria-pressed=true]{border-color:var(--l);box-shadow:0 0 0 2px var(--t),0 5px 16px -6px rgba(74,46,24,.25)}
 .pp svg{position:static;width:40px;height:40px;border-radius:50%;background:var(--t);flex:0 0 auto}
 .pp svg path,.pp svg circle{fill:var(--l);stroke:none;opacity:.8}
 .pp b{font-size:13px;line-height:1.22;font-weight:620;letter-spacing:-.005em}
@@ -311,17 +309,17 @@ table.tbl td:first-child{color:var(--ink);font-weight:520}
 .adorno{position:absolute;height:auto;pointer-events:none}
 .ficha{border:1px solid var(--hair);border-left:3px solid var(--cedro);border-radius:var(--radius);background:var(--surface);padding:20px 24px;display:grid;gap:7px;max-width:860px}
 .ficha.gimate{border-left-color:var(--azul)}
-.ficha.mex{border-left-color:#A97B45}
+.ficha.mex{border-left-color:#AD7434}
 
-.arbol-lienzo .ficha{position:absolute;z-index:5;width:330px;padding:16px 18px;box-shadow:0 14px 36px -10px rgba(20,24,26,.35)}
+.arbol-lienzo .ficha{position:absolute;z-index:5;width:330px;padding:16px 18px;box-shadow:0 14px 36px -10px rgba(74,46,24,.35)}
 .arbol-lienzo .ficha p{font-size:15px;line-height:1.5}
 
 /* árbol en pantallas angostas: de la familia hacia atrás */
 .arbol-movil ul{list-style:none;margin:0;padding:0 0 0 17px}
 .arbol-movil>ul{padding:0}
 .arbol-movil li{position:relative;padding-top:10px}
-.arbol-movil li li::before{content:"";position:absolute;left:-11px;top:0;height:40px;width:11px;border-left:1.75px solid #A9ACA2;border-bottom:1.75px solid #A9ACA2;border-bottom-left-radius:8px}
-.arbol-movil li li:not(:last-child)::after{content:"";position:absolute;left:-11px;top:0;bottom:0;border-left:1.75px solid #A9ACA2}
+.arbol-movil li li::before{content:"";position:absolute;left:-11px;top:0;height:40px;width:11px;border-left:1.75px solid #A08463;border-bottom:1.75px solid #A08463;border-bottom-left-radius:8px}
+.arbol-movil li li:not(:last-child)::after{content:"";position:absolute;left:-11px;top:0;bottom:0;border-left:1.75px solid #A08463}
 .arbol-movil .pp{width:100%;display:grid;grid-template-columns:40px 1fr auto;grid-template-rows:auto auto;gap:0 11px;text-align:left;padding:8px 11px;border-top-width:1px;border-left:3px solid var(--l)}
 .arbol-movil .pp svg{grid-row:1/3}
 .arbol-movil .pp b{font-size:15px;grid-column:2;grid-row:1;align-self:end}
@@ -329,3 +327,17 @@ table.tbl td:first-child{color:var(--ink);font-weight:520}
 .arbol-movil .pp .lib{grid-column:3;grid-row:1/3;align-self:center}
 .arbol-movil .ficha{margin-top:8px;padding:14px 16px}
 .cta a{overflow-wrap:anywhere}
+
+/* ---------- papel, tinta y mosaico ---------- */
+body,section.panel.banda{background-image:url(../img/papel.webp);background-size:360px}
+section.panel:not(.banda){background:none}
+.card,.village,.cta,.callout,.ficha,.btn{border-radius:20px 11px 18px 12px/12px 19px 11px 20px}
+.card,.village,.ficha{border-color:var(--hair-strong)}
+.btn{border-width:1.5px;padding-inline:24px}
+/* cenefa de mosaico: va encima del relleno de la sección y no mueve nada */
+section.panel.banda,footer.foot{position:relative}
+section.panel.banda::before,.franja-caja+footer::before{content:"";position:absolute;inset:0 0 auto;height:28px;background:url(../img/azulejo.svg) 50% 0/28px 28px repeat-x;border-block:1.5px solid #6B4A33;opacity:.88}
+main+.franja-caja+footer.foot{max-width:none;padding:58px max(var(--sp),calc((100% - var(--ancho))/2)) 60px}
+/* cada icono, dentro de un arco */
+.icono{width:58px;height:68px;padding:15px 9px 9px;background:var(--surface);border:1.5px solid #8A6242;border-radius:29px 29px 5px 5px/36px 36px 5px 5px;stroke:var(--cedro)}
+.pp svg{border-radius:20px 20px 5px 5px/24px 24px 5px 5px}

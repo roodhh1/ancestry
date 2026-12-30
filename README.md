@@ -43,7 +43,7 @@ Agrega un archivo `CNAME` en la raíz con el dominio, por ejemplo `raices.ejempl
 - Mapas: iframes de Google Maps, sin clave de API.
 - Cada sección tiene su propio ancla: `index.html#docs`, `expediente.html#adn`, etc. Los enlaces se pueden compartir directamente.
 - Las imágenes cargan en diferido (`loading="lazy"`), con `width` y `height` para que los saltos no se muevan.
-- Ilustraciones: SVG dibujado para el sitio. El cedro del Líbano, y flores y aves inspiradas en los tenangos otomíes de Hidalgo.
+- Ilustraciones: tinta y acuarela, originales del sitio (`img/*.webp`, `img/azulejo.svg`, `img/papel.webp`). Mandan los motivos libaneses: triple arco, cedro, mosaico. Lo mexicano acompaña: sierra de Hidalgo, flores y aves inspiradas en los tenangos otomíes.
 
 ## Si hay que actualizar el contenido
 

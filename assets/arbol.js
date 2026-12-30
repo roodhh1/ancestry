@@ -120,7 +120,7 @@
     // un árbol de cada lado del mar, en los huecos de abajo
     [['cedro', 0], ['tenango', 1]].forEach(function (a) {
       var img = el('img', 'adorno');
-      img.src = 'img/' + a[0] + '.svg';
+      img.src = 'img/' + a[0] + '.webp';
       img.alt = '';
       var ancho = Math.min(260, W * 0.27);
       img.style.width = ancho + 'px';
