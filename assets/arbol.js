@@ -10,7 +10,7 @@
     maria:     { n: 'María Nassif', a: '', s: 'm', fam: 'jottar', lib: 1, t: 'Mamá de Dolores, Juan y Lázaro. Su apellido aparece en las actas como Nocif, Nacis y Nasis.' },
     procopio:  { n: 'Procopio Hernández', a: 'n. c. 1875', s: 'h', fam: 'mex', t: 'Papá de Crisóstomo, Estanislao y Mauro.' },
     guadalupe: { n: 'Guadalupe Godines', a: '', s: 'm', fam: 'mex', t: 'Mamá de Crisóstomo, Estanislao y Mauro.' },
-    domingo:   { n: 'Domingo Lasses', a: 'm. c. 1917', s: 'h', fam: 'jottar', t: 'Papá de Amelia. Todavía no sabemos dónde nació ni cómo se escribía su apellido en árabe.' },
+    domingo:   { n: 'Domingo Lasses', a: 'm. c. 1917', s: 'h', fam: 'jottar', t: 'Papá de Amelia. Todavía no sabemos dónde nació. Quizá era de los Lasses de Tulancingo, a quienes la familia recuerda como primos.' },
     dolores:   { n: 'Dolores Jottar Nassif', a: 'n. c. 1892', s: 'm', fam: 'jottar', lib: 1, t: 'En el censo de 1930 era jefa de familia en Huayacocotla y hablaba árabe. Sus hermanos fueron Juan, que se casó en Huayacocotla en 1923, y Lázaro, que murió en la Ciudad de México en 1947.' },
     jacobo:    { n: 'Jacobo Gimate', a: 'c. 1867 – antes de 1923', s: 'h', fam: 'gimate', lib: 1, t: 'Del distrito de Trípoli, probablemente de Ardeh o de un pueblo vecino. Papá de José Jacobo.' },
     emilia:    { n: 'Emilia Raat', a: 'c. 1869 – antes de 1923', s: 'm', fam: 'gimate', lib: 1, t: 'Mamá de José Jacobo. En árabe su apellido era muy probablemente Raad.' },
